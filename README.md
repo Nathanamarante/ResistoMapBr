@@ -17,21 +17,21 @@ ResistoMap was a coursework project: a single Google Colab notebook that screene
 genomes from Brazil for resistance genes with BLASTn, using 75 reference sequences from CARD as queries. BLAST+
 was its only search tool; no dedicated resistance-gene caller was used.
 
-A review made after the course found problems that cannot be patched in place:
+A review made in December 2026 found problems that cannot be patched in place:
 
 - **Low sensitivity.** Set against the resistance genotypes NCBI publishes for the same assemblies, the screen
   detects 705 of 2,062 acquired resistance determinants (34%) in the 675 genomes that could be compared.
 - **Chromosomal genes counted as resistance.** 7.7 of the mean 10.1 "resistance genes" per genome are
-  chromosomal genes that nearly every *S. enterica* carries.
+  chromosomal genes found in 93.6% to 100% of the genomes analysed.
 - **Alleles counted as genes.** The 43 "distinct genes" reported are 19 distinct detection patterns, and most
   of the allele names are not the allele present.
-- **A cohort that is not a sample.** The assemblies analysed are the first 775 accessions of the list, so
-  nothing submitted after September 2023 is in it.
-- **Not reproducible.** The notebook runs only on the author's Google Drive, with no pinned versions.
+- **A cohort that is not a sample.** Every assembly that can be identified comes from the first 775 of the
+  4,561 accessions listed, the oldest part of the collection.
+- **Not reproducible.** The notebook can be run only on the author's Google Drive, with no pinned versions.
 
-The full list, with the evidence for each item and a script that recomputes every number, is in the
-[Known issues](https://github.com/Nathanamarante/ResistoMap#known-issues-review-after-the-course) section of
-the ResistoMap README.
+The full list, with the evidence for each item and a script that recomputes the counts from the committed
+tables, is in the [Known issues](https://github.com/Nathanamarante/ResistoMap#known-issues-december-2026-review)
+section of the ResistoMap README.
 
 ---
 
@@ -55,20 +55,21 @@ None of this exists yet. This page will be replaced by real documentation when t
 
 ## Em português
 
-**Situação: não iniciado.** Em dezembro de 2026 este repositório ainda não tem código. É aqui que a análise
+**Situação: não iniciado.** Até dezembro de 2026, este repositório não tem código. É aqui que a análise
 feita no [ResistoMap](https://github.com/Nathanamarante/ResistoMap) será reescrita do zero. O ResistoMap foi um
 projeto de disciplina, está descontinuado e segue público como registro de onde o trabalho começou.
 
-A única ferramenta de busca do ResistoMap foi o BLAST+; nenhum identificador dedicado de genes de resistência
-foi usado. Uma revisão feita depois da disciplina mostrou problemas que não se resolvem com remendo: posto ao
-lado dos genótipos de resistência que o NCBI publica para as mesmas montagens, o rastreio detecta 34% dos
-determinantes adquiridos (705 de 2.062); 7,7 dos 10,1 "genes de resistência" médios por genoma são genes
-cromossômicos que quase toda *S. enterica* carrega; os 43 "genes distintos" são 19 padrões de detecção; a
-coorte são os primeiros 775 acessos da lista, não uma amostra; e o notebook só roda no Google Drive do autor.
-A lista completa está na seção
-[Problemas conhecidos](https://github.com/Nathanamarante/ResistoMap/blob/main/README.pt.md#problemas-conhecidos-revisão-feita-depois-da-disciplina).
+A única ferramenta de busca do ResistoMap foi o BLAST+; nenhuma ferramenta dedicada à identificação de genes
+de resistência foi usada. Uma revisão feita em dezembro de 2026 mostrou problemas que não se resolvem com remendo: em
+comparação com os genótipos de resistência que o NCBI publica para as mesmas montagens, o rastreio detecta 34%
+dos determinantes adquiridos (705 de 2.062, nos 675 genomas comparáveis); em média, 7,7 dos 10,1 "genes de
+resistência" por genoma são genes cromossômicos, encontrados em 93,6% a 100% dos genomas analisados; os 43
+"genes distintos" são 19 padrões de detecção, e a maioria dos nomes de alelo não corresponde ao alelo presente; toda
+montagem que pode ser identificada vem dos primeiros 775 dos 4.561 acessos listados, a parte mais antiga da
+coleção; e o notebook só pode ser executado no Google Drive do autor. A lista completa está na seção
+[Problemas conhecidos](https://github.com/Nathanamarante/ResistoMap/blob/main/README.pt.md#problemas-conhecidos-revisão-de-dezembro-de-2026).
 
-O plano é um pipeline reprodutível: AMRFinderPlus como identificador, Nextflow com contêineres e versões fixadas,
+O plano é um pipeline reprodutível: AMRFinderPlus como ferramenta de identificação dos genes, Nextflow com contêineres e versões fixadas,
 coorte declarada e baixada pelo próprio pipeline, testes e integração contínua. A meta de longo prazo é uma
 ferramenta que qualquer pessoa possa rodar nos próprios genomas.
 
