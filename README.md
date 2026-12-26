@@ -1,12 +1,13 @@
 # ResistoMapBr
 
-**Planned rewrite of [ResistoMap](https://github.com/Nathanamarante/ResistoMap): antimicrobial resistance
+**Rewrite of [ResistoMap](https://github.com/Nathanamarante/ResistoMap): antimicrobial resistance
 determinants in public *Salmonella enterica* genomes from Brazil, as a reproducible pipeline.**
 
-![Status](https://img.shields.io/badge/status-planned%2C%20not%20started-lightgrey)
+![Status](https://img.shields.io/badge/status-in%20progress-yellow)
 
-> **Status: not started.** As of December 2026 there is no code in this repository. It is where the analysis
-> first attempted in [ResistoMap](https://github.com/Nathanamarante/ResistoMap) will be rewritten from scratch.
+> **Status: in progress.** The analysis first attempted in
+> [ResistoMap](https://github.com/Nathanamarante/ResistoMap) is being rewritten here from scratch. No code has
+> been published yet: the work is paused for the end-of-year holidays (December 2026) and resumes after them.
 > ResistoMap itself is discontinued and stays public as a record of where the work started.
 
 ---
@@ -49,29 +50,32 @@ section of the ResistoMap README.
 
 The longer-term aim is a tool that anyone can run on their own genomes, not only on this cohort.
 
-None of this exists yet. This page will be replaced by real documentation when the first milestone lands.
+None of this has been published yet. This page will be replaced by real documentation when the first milestone
+lands.
 
 ---
 
 ## Em português
 
-**Situação: não iniciado.** Até dezembro de 2026, este repositório não tem código. É aqui que a análise
-feita no [ResistoMap](https://github.com/Nathanamarante/ResistoMap) será reescrita do zero. O ResistoMap foi um
-projeto de disciplina, está descontinuado e segue público como registro de onde o trabalho começou.
+**Situação: em andamento.** A análise feita no [ResistoMap](https://github.com/Nathanamarante/ResistoMap) está
+sendo reescrita aqui do zero. Nenhum código foi publicado ainda: o trabalho está em pausa durante as festas de
+fim de ano (dezembro de 2026) e será retomado em seguida. O ResistoMap foi um projeto de disciplina, está
+descontinuado e segue público como registro de onde o trabalho começou.
 
 A única ferramenta de busca do ResistoMap foi o BLAST+; nenhuma ferramenta dedicada à identificação de genes
-de resistência foi usada. Uma revisão feita em dezembro de 2026 mostrou problemas que não se resolvem com remendo: em
-comparação com os genótipos de resistência que o NCBI publica para as mesmas montagens, o rastreio detecta 34%
-dos determinantes adquiridos (705 de 2.062, nos 675 genomas comparáveis); em média, 7,7 dos 10,1 "genes de
-resistência" por genoma são genes cromossômicos, encontrados em 93,6% a 100% dos genomas analisados; os 43
-"genes distintos" são 19 padrões de detecção, e a maioria dos nomes de alelo não corresponde ao alelo presente; toda
-montagem que pode ser identificada vem dos primeiros 775 dos 4.561 acessos listados, a parte mais antiga da
-coleção; e o notebook só pode ser executado no Google Drive do autor. A lista completa está na seção
-[Problemas conhecidos](https://github.com/Nathanamarante/ResistoMap/blob/main/README.pt.md#problemas-conhecidos-revisão-de-dezembro-de-2026).
+de resistência foi usada. Uma revisão feita em dezembro de 2026 mostrou problemas que não se resolvem com
+remendo: em comparação com os genótipos de resistência que o NCBI publica para as mesmas montagens, o rastreio
+detecta 34% dos determinantes adquiridos (705 de 2.062, nos 675 genomas comparáveis); em média, 7,7 dos 10,1
+"genes de resistência" por genoma são genes cromossômicos, encontrados em 93,6% a 100% dos genomas analisados;
+os 43 "genes distintos" são 19 padrões de detecção, e a maioria dos nomes de alelo não corresponde ao alelo
+presente; toda montagem que pode ser identificada vem dos primeiros 775 dos 4.561 acessos listados, a parte
+mais antiga da coleção; e o notebook só pode ser executado no Google Drive do autor. A lista completa está na
+seção [Problemas
+conhecidos](https://github.com/Nathanamarante/ResistoMap/blob/main/README.pt.md#problemas-conhecidos-revisão-de-dezembro-de-2026).
 
-O plano é um pipeline reprodutível: AMRFinderPlus como ferramenta de identificação dos genes, Nextflow com contêineres e versões fixadas,
-coorte declarada e baixada pelo próprio pipeline, testes e integração contínua. A meta de longo prazo é uma
-ferramenta que qualquer pessoa possa rodar nos próprios genomas.
+O plano é um pipeline reprodutível: AMRFinderPlus como ferramenta de identificação dos genes, Nextflow com
+contêineres e versões fixadas, coorte declarada e baixada pelo próprio pipeline, testes e integração contínua.
+A meta de longo prazo é uma ferramenta que qualquer pessoa possa rodar nos próprios genomas.
 
 ---
 
