@@ -73,8 +73,8 @@ ResistoMap README.
 
 ## Credits
 
-Project by Nathan Bryce Amarante de Sá ([@Nathanamarante](https://github.com/Nathanamarante)), who set the goal
-and will write the code. The plan was written by an AI agent (Claude), which will also review the code.
+Project by Nathan Bryce Amarante de Sá ([@Nathanamarante](https://github.com/Nathanamarante)), who defined the
+goal and had the help of an AI agent (Claude) to draw up the plan.
 
 The pipeline will be built from the [nf-core](https://nf-co.re) template and reuse nf-core modules. It is not
 part of nf-core. It is also unrelated to the 2017 web tool
