@@ -4,11 +4,10 @@
 Nextflow pipeline.** Rewrite of [ResistoMap](https://github.com/Nathanamarante/ResistoMap); the first case
 study is *Salmonella enterica* from Brazil.
 
-![Status](https://img.shields.io/badge/status-in%20progress-yellow)
+![Status](https://img.shields.io/badge/status-in%20preparation-yellow)
 
-> **Status: in progress, not ready for use.** No code has been published yet. The work is paused for the
-> end-of-year holidays (December 2026) and resumes after them. Everything below describes the design, not
-> something you can run today.
+> **Status: in preparation, not ready for use.** This repository holds the plan; no code has been published
+> yet. Everything below describes the design, not something you can run today.
 
 ---
 
@@ -74,7 +73,8 @@ ResistoMap README.
 
 ## Credits
 
-Developed by Nathan Bryce Amarante de Sá ([@Nathanamarante](https://github.com/Nathanamarante)).
+Project by Nathan Bryce Amarante de Sá ([@Nathanamarante](https://github.com/Nathanamarante)), who set the goal
+and will write the code. The plan was written by an AI agent (Claude), which will also review the code.
 
 The pipeline will be built from the [nf-core](https://nf-co.re) template and reuse nf-core modules. It is not
 part of nf-core. It is also unrelated to the 2017 web tool
